@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -ex
+
+pip install git+https://github.com/AllenNeuralDynamics/aind_exaspim_register_cells.git
